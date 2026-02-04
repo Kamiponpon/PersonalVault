@@ -1,0 +1,248 @@
+{
+  "main": {
+    "id": "1ae388fb9109510a",
+    "type": "split",
+    "children": [
+      {
+        "id": "ad39cc3001bd5ff9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e25b455b7ea2143",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "HQ/Concepto HQ.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Concepto HQ"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bf282249d01767da",
+    "type": "split",
+    "children": [
+      {
+        "id": "f5daeb7a8b9e5221",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ebb2b0c6525a5255",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d2600a9715888938",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8953f07786ec5966",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c9938d4e48fcf530",
+    "type": "split",
+    "children": [
+      {
+        "id": "1a156309c1c0077a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d7db0a5c6a99fe9e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Obsidian/Cofre/SO/Hiilos de usuario.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Hiilos de usuario"
+            }
+          },
+          {
+            "id": "4a3e5f336cd2fb74",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Obsidian/Cofre/SO/Hiilos de usuario.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Hiilos de usuario"
+            }
+          },
+          {
+            "id": "8d7fb9a7fba4587b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "bcc9360411dcbad6",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7a4129992810826a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Obsidian/Cofre/SO/Hiilos de usuario.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Hiilos de usuario"
+            }
+          },
+          {
+            "id": "8f939c2cbdf67f41",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 365.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-full-calendar:Open Full Calendar": false,
+      "obsidian-kanban:Create new board": false
+    }
+  },
+  "active": "b0ed49ee43278b06",
+  "lastOpenFiles": [
+    "HQ/Concepto HQ.md",
+    "HQ/Centro de Comando.md",
+    "HQ/PROYECTOS/Asistente diagnosticador/AD - Diagrama.md",
+    "OLD_OBS_BCK/SO/T3/Apuntes de Docker.md",
+    "OLD_OBS_BCK/SO/T3",
+    "OLD_OBS_BCK/SO",
+    "OLD_OBS_BCK/IMAGES/Pasted image 20251114113814.png",
+    "OLD_OBS_BCK/IMAGES/Pasted image 20251114010842.png",
+    "OLD_OBS_BCK/IMAGES/Pasted image 20251114010609.png",
+    "OLD_OBS_BCK/IMAGES/Pasted image 20251114010534.png",
+    "OLD_OBS_BCK/IMAGES/Pasted image 20251113212815.png",
+    "OLD_OBS_BCK/IMAGES",
+    "OLD_OBS_BCK/Driver8323 analisis/Notas C++.md",
+    "OLD_OBS_BCK/Driver8323 analisis/DRV8323 datasheet.md",
+    "OLD_OBS_BCK/Driver8323 analisis/drv82323.cc (moteus).md",
+    "OLD_OBS_BCK/Driver8323 analisis",
+    "OLD_OBS_BCK/as5600 Analisis/Libreria As5600.md",
+    "OLD_OBS_BCK/as5600 Analisis",
+    "OLD_OBS_BCK",
+    "Pasted Image 20251226192317_381.png",
+    "Pasted Image 20251226192413_255.png",
+    "Pasted Image 20251226193735_947.png",
+    "Excalidraw/Scripts/Downloaded/Mindmap Builder.md",
+    "Sysmic/VSSL/Firmware/Tareas/Comunicacion multiple robot/Comunicación multiple robot.md",
+    "Sysmic/VSSL/Gestion/Tareas/Choque - robot.md",
+    "Sysmic/VSSL/Software/Rust/Scripts de Rust.md",
+    "Sysmic/VSSL/Gestion/Tareas/Wishlist - ayuda asincronica.md",
+    "Sysmic/VSSL/Software/Rust",
+    "Sysmic/Addons.md",
+    "Sysmic/Untitled.md",
+    "Sysmic/Untitled Kanban.md",
+    "Sysmic/Notas Personales/Platformio.md",
+    "Sysmic/Notas Personales",
+    "Sysmic/URGENTE.md",
+    "Sysmic/Quien hace que.md",
+    "Sysmic/VSSL/Now what.md",
+    "Sysmic/Quien hace Que",
+    "Sysmic/VSSL/Gestion/Tareas",
+    "Sysmic/SSL/Software/Tareas/Terminar de leer papers/Papers.md",
+    "Sysmic/SSL/Software/Tareas/Jugadas/Hacer y debuggear plays.md",
+    "Sysmic/SSL/Mec/Tareas/Ajuste de tamaño/Cambio de tamaño.md",
+    "Sysmic/SSL/Firmware/Tareas/Firmware phoenix/Firmware de phoenix.md",
+    "Sysmic/SSL/Hardware/Tareas Grandes/Mainboard nueva/Mainboard nueva.md",
+    "2026-01-11.md",
+    "Pasted Image 20251222141534_744.png",
+    "Excalidraw/Scripts/Downloaded/Mindmap Builder.svg",
+    "Untitled.canvas"
+  ]
+}
