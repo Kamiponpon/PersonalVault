@@ -11,12 +11,14 @@
             "id": "1e25b455b7ea2143",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "HQ/Concepto HQ.md"
+                "file": "Trabajo/Lectura Panel solar/Idea Main.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Concepto HQ"
+              "icon": "lucide-file",
+              "title": "Idea Main"
             }
           }
         ]
@@ -42,7 +44,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Explorador de archivos"
             }
           },
           {
@@ -182,22 +184,26 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-full-calendar:Open Full Calendar": false,
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "b0ed49ee43278b06",
+  "active": "1e25b455b7ea2143",
   "lastOpenFiles": [
+    "Trabajo/Lectura Panel solar/ina230.pdf",
+    "Trabajo/Lectura Panel solar/Idea Main.md",
     "HQ/Concepto HQ.md",
+    "Trabajo/Lectura Panel solar",
+    "Trabajo",
     "HQ/Centro de Comando.md",
     "HQ/PROYECTOS/Asistente diagnosticador/AD - Diagrama.md",
     "OLD_OBS_BCK/SO/T3/Apuntes de Docker.md",
@@ -229,18 +235,13 @@
     "Sysmic/Untitled.md",
     "Sysmic/Untitled Kanban.md",
     "Sysmic/Notas Personales/Platformio.md",
-    "Sysmic/Notas Personales",
     "Sysmic/URGENTE.md",
     "Sysmic/Quien hace que.md",
     "Sysmic/VSSL/Now what.md",
-    "Sysmic/Quien hace Que",
-    "Sysmic/VSSL/Gestion/Tareas",
     "Sysmic/SSL/Software/Tareas/Terminar de leer papers/Papers.md",
     "Sysmic/SSL/Software/Tareas/Jugadas/Hacer y debuggear plays.md",
     "Sysmic/SSL/Mec/Tareas/Ajuste de tamaño/Cambio de tamaño.md",
     "Sysmic/SSL/Firmware/Tareas/Firmware phoenix/Firmware de phoenix.md",
-    "Sysmic/SSL/Hardware/Tareas Grandes/Mainboard nueva/Mainboard nueva.md",
-    "2026-01-11.md",
     "Pasted Image 20251222141534_744.png",
     "Excalidraw/Scripts/Downloaded/Mindmap Builder.svg",
     "Untitled.canvas"
